@@ -21,3 +21,10 @@ jobs:
 
       - name: Build
         run: echo "Build completed"
+  deploy:
+    needs: test-and-build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Deploy step
+        run: echo "Application deployed successfully to server"
