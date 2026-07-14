@@ -1,1 +1,2 @@
 Benim ilk Git dosyam
+Bugün Git öğreniyorum.
